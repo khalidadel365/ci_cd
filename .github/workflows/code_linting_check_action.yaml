@@ -6,8 +6,8 @@ name: Code Linting Check Action
 
 on:
   pull_request:
-    branches:
-      - develop
+    types: [opened, closed, reopened]
+
 jobs:
   flutter_analyze:
     name: Run flutter analyze
